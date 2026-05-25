@@ -1,0 +1,13 @@
+[
+  {
+    "id": "seed-20260421-lunch",
+    "createdAt": "2026-04-21T12:10:00+08:00",
+    "source": "seeded_lifestyle",
+    "rawText": "午饭 食堂小炒",
+    "amount": 18.0,
+    "category": "餐饮",
+    "merchant": "食堂",
+    "confidence": 0.86,
+    "note": "按用户要求补录的生活惯例流水，不是 demo 展示数据。"
+  }
+]

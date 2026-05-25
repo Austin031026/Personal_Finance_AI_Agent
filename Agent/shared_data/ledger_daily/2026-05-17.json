@@ -1,0 +1,81 @@
+[
+  {
+    "id": "20260517023915-37f8a692",
+    "createdAt": "2026-05-17T02:39:15.175157+08:00",
+    "source": "qq",
+    "channel": "qq",
+    "userId": "19A458F49F5151DCD435470182616870",
+    "nickname": "Austin",
+    "parser": "qq_rules",
+    "rawText": "中午吃了个饭（CATERERS，38.40港币→33.33人民币）",
+    "amount": 33.33,
+    "category": "餐饮",
+    "merchant": "CATERERS",
+    "confidence": 0.85,
+    "note": "跨境港币消费，汇率1港币=0.868213人民币",
+    "advice": [
+      "这条 QQ 记录缺少金额，补充金额后才能进入预算统计。"
+    ]
+  },
+  {
+    "id": "20260517030249-41ca5966",
+    "createdAt": "2026-05-17T03:02:49.756926+08:00",
+    "source": "qq",
+    "channel": "qq",
+    "userId": "19A458F49F5151DCD435470182616870",
+    "nickname": "Austin",
+    "parser": "qq_rules_image_confirmed",
+    "rawText": "付款截图确认：中午吃饭",
+    "amount": 39.75,
+    "category": "餐饮",
+    "merchant": "",
+    "confidence": 0.8,
+    "advice": [
+      "已根据你的补充把这张付款截图记到账本。",
+      "这笔餐饮偏高，可以标记为聚餐或特殊支出，避免误判日常饭费。"
+    ],
+    "imagePath": "/Users/austin/.openclaw/media/qqbot/downloads/A85F23586DB02F9DD0FECFFADEDDA1C2_1778958133145_371398.png",
+    "pendingId": "20260517030227-6a75f654",
+    "confirmationText": "中午吃饭"
+  },
+  {
+    "id": "20260517030529-1f178327",
+    "createdAt": "2026-05-17T03:05:29.471558+08:00",
+    "source": "qq",
+    "channel": "qq",
+    "userId": "19A458F49F5151DCD435470182616870",
+    "nickname": "Austin",
+    "parser": "qq_rules",
+    "rawText": "我买了个手机1999",
+    "amount": 1999.0,
+    "category": "数码",
+    "merchant": "",
+    "confidence": 0.62,
+    "advice": [
+      "这条 QQ 记录缺少金额，补充金额后才能进入预算统计。"
+    ],
+    "pairedReimbursement": true,
+    "relatedIncomeId": "20260517030529-5415596f"
+  },
+  {
+    "id": "20260517115543-34534c82",
+    "createdAt": "2026-05-17T11:55:43.305151+08:00",
+    "source": "qq",
+    "channel": "qq",
+    "userId": "19A458F49F5151DCD435470182616870",
+    "nickname": "Austin",
+    "parser": "qq_rules_image_confirmed",
+    "rawText": "付款截图确认：早饭",
+    "amount": 39.75,
+    "category": "餐饮",
+    "merchant": "",
+    "confidence": 0.8,
+    "advice": [
+      "已根据你的补充把这张付款截图记到账本。",
+      "这笔餐饮偏高，可以标记为聚餐或特殊支出，避免误判日常饭费。"
+    ],
+    "imagePath": "/Users/austin/.openclaw/media/qqbot/downloads/A85F23586DB02F9DD0FECFFADEDDA1C2_1778990101261_fc3ea0.png",
+    "pendingId": "20260517115519-093a75b8",
+    "confirmationText": "早饭"
+  }
+]

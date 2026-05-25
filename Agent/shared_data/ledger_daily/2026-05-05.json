@@ -1,0 +1,13 @@
+[
+  {
+    "id": "seed-20260505-lunch",
+    "createdAt": "2026-05-05T12:20:00+08:00",
+    "source": "seeded_lifestyle",
+    "rawText": "午饭 盖浇饭",
+    "amount": 18.0,
+    "category": "餐饮",
+    "merchant": "食堂",
+    "confidence": 0.86,
+    "note": "按用户要求补录的生活惯例流水，不是 demo 展示数据。"
+  }
+]

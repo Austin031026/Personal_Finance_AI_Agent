@@ -1,0 +1,24 @@
+[
+  {
+    "id": "seed-20260503-movie",
+    "createdAt": "2026-05-03T20:00:00+08:00",
+    "source": "seeded_lifestyle",
+    "rawText": "和同学看电影",
+    "amount": 42.0,
+    "category": "娱乐",
+    "merchant": "",
+    "confidence": 0.86,
+    "note": "按用户要求补录的生活惯例流水，不是 demo 展示数据。"
+  },
+  {
+    "id": "seed-20260503-milktea",
+    "createdAt": "2026-05-03T21:30:00+08:00",
+    "source": "seeded_lifestyle",
+    "rawText": "奶茶",
+    "amount": 16.0,
+    "category": "餐饮",
+    "merchant": "",
+    "confidence": 0.86,
+    "note": "按用户要求补录的生活惯例流水，不是 demo 展示数据。"
+  }
+]

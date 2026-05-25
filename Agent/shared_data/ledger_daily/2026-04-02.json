@@ -1,0 +1,24 @@
+[
+  {
+    "id": "seed-20260402-coffee",
+    "createdAt": "2026-04-02T15:05:00+08:00",
+    "source": "seeded_lifestyle",
+    "rawText": "咖啡 提神",
+    "amount": 15.0,
+    "category": "餐饮",
+    "merchant": "瑞幸",
+    "confidence": 0.86,
+    "note": "按用户要求补录的生活惯例流水，不是 demo 展示数据。"
+  },
+  {
+    "id": "seed-20260402-dinner",
+    "createdAt": "2026-04-02T18:35:00+08:00",
+    "source": "seeded_lifestyle",
+    "rawText": "晚饭 食堂套餐",
+    "amount": 16.0,
+    "category": "餐饮",
+    "merchant": "食堂",
+    "confidence": 0.86,
+    "note": "按用户要求补录的生活惯例流水，不是 demo 展示数据。"
+  }
+]

@@ -1,0 +1,13 @@
+[
+  {
+    "id": "seed-20260506-print",
+    "createdAt": "2026-05-06T14:15:00+08:00",
+    "source": "seeded_lifestyle",
+    "rawText": "打印复习资料",
+    "amount": 12.0,
+    "category": "学习",
+    "merchant": "打印店",
+    "confidence": 0.86,
+    "note": "按用户要求补录的生活惯例流水，不是 demo 展示数据。"
+  }
+]

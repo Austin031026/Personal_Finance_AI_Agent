@@ -1,0 +1,13 @@
+[
+  {
+    "id": "seed-20260427-supermarket",
+    "createdAt": "2026-04-27T17:30:00+08:00",
+    "source": "seeded_lifestyle",
+    "rawText": "超市补货",
+    "amount": 72.0,
+    "category": "生活用品",
+    "merchant": "超市",
+    "confidence": 0.86,
+    "note": "按用户要求补录的生活惯例流水，不是 demo 展示数据。"
+  }
+]

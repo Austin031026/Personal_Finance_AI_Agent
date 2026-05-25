@@ -1,0 +1,24 @@
+[
+  {
+    "id": "seed-20260407-dinner",
+    "createdAt": "2026-04-07T19:10:00+08:00",
+    "source": "seeded_lifestyle",
+    "rawText": "晚饭 热干面",
+    "amount": 14.0,
+    "category": "餐饮",
+    "merchant": "",
+    "confidence": 0.86,
+    "note": "按用户要求补录的生活惯例流水，不是 demo 展示数据。"
+  },
+  {
+    "id": "seed-20260407-milktea",
+    "createdAt": "2026-04-07T21:20:00+08:00",
+    "source": "seeded_lifestyle",
+    "rawText": "奶茶",
+    "amount": 16.0,
+    "category": "餐饮",
+    "merchant": "",
+    "confidence": 0.86,
+    "note": "按用户要求补录的生活惯例流水，不是 demo 展示数据。"
+  }
+]

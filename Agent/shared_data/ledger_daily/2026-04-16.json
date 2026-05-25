@@ -1,0 +1,13 @@
+[
+  {
+    "id": "seed-20260416-metro",
+    "createdAt": "2026-04-16T08:35:00+08:00",
+    "source": "seeded_lifestyle",
+    "rawText": "地铁往返",
+    "amount": 6.0,
+    "category": "交通",
+    "merchant": "",
+    "confidence": 0.86,
+    "note": "按用户要求补录的生活惯例流水，不是 demo 展示数据。"
+  }
+]

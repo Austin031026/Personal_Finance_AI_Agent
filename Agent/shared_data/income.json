@@ -1,0 +1,40 @@
+[
+  {
+    "id": "20260516130456-05a93953",
+    "createdAt": "2026-05-16T13:04:56.712092+08:00",
+    "source": "qq",
+    "channel": "qq",
+    "userId": "19A458F49F5151DCD435470182616870",
+    "nickname": "Austin",
+    "parser": "income_rules_pair",
+    "rawText": "我买ipone花了4299，我爸给我报销了5000",
+    "amount": 5000.0,
+    "category": "报销",
+    "payer": "",
+    "confidence": 0.92,
+    "relatedExpenseId": "20260516130456-1659b33d",
+    "relatedExpenseTitle": "我买ipone花了4299",
+    "relatedExpenseAmount": 4299.0,
+    "relatedExpenseDate": "2026-05-16",
+    "note": "这条收入用于解释对应大额消费，不直接删除或抵消原消费流水。"
+  },
+  {
+    "id": "20260517030529-5415596f",
+    "createdAt": "2026-05-17T03:05:29.471677+08:00",
+    "source": "qq",
+    "channel": "qq",
+    "userId": "19A458F49F5151DCD435470182616870",
+    "nickname": "Austin",
+    "parser": "income_rules_pair",
+    "rawText": "我买了个手机1999，我爸妈报销了2000元",
+    "amount": 2000.0,
+    "category": "报销",
+    "payer": "父母",
+    "confidence": 0.92,
+    "relatedExpenseId": "20260517030529-1f178327",
+    "relatedExpenseTitle": "我买了个手机1999",
+    "relatedExpenseAmount": 1999.0,
+    "relatedExpenseDate": "2026-05-17",
+    "note": "这条收入用于解释对应大额消费，不直接删除或抵消原消费流水。"
+  }
+]

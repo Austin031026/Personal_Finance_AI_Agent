@@ -1,0 +1,13 @@
+[
+  {
+    "id": "seed-20260502-groceries",
+    "createdAt": "2026-05-02T16:35:00+08:00",
+    "source": "seeded_lifestyle",
+    "rawText": "超市买水果和日用品",
+    "amount": 75.0,
+    "category": "生活用品",
+    "merchant": "超市",
+    "confidence": 0.86,
+    "note": "按用户要求补录的生活惯例流水，不是 demo 展示数据。"
+  }
+]

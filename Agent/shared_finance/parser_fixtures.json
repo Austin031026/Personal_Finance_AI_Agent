@@ -1,0 +1,38 @@
+[
+  {
+    "text": "今天早上我吃了4¥的豆沙包",
+    "amount": 4,
+    "category": "餐饮",
+    "merchant": ""
+  },
+  {
+    "text": "给兄弟做了一个网页，用了 DeepSeek API 6毛钱",
+    "amount": 0.6,
+    "category": "AI工具",
+    "merchant": "DeepSeek API"
+  },
+  {
+    "text": "模型调用用了 35 分",
+    "amount": 0.35,
+    "category": "AI工具",
+    "merchant": ""
+  },
+  {
+    "text": "买了一个520¥的520礼物",
+    "amount": 520,
+    "category": "社交礼物",
+    "merchant": ""
+  },
+  {
+    "text": "一个大饼花了四块三毛钱",
+    "amount": 4.3,
+    "category": "餐饮",
+    "merchant": ""
+  },
+  {
+    "text": "我吃了一碗面，是10+2",
+    "amount": 12,
+    "category": "餐饮",
+    "merchant": ""
+  }
+]

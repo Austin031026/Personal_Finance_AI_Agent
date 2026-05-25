@@ -1,0 +1,13 @@
+[
+  {
+    "id": "seed-20260412-supplies",
+    "createdAt": "2026-04-12T16:45:00+08:00",
+    "source": "seeded_lifestyle",
+    "rawText": "买纸巾和洗衣液",
+    "amount": 64.0,
+    "category": "生活用品",
+    "merchant": "超市",
+    "confidence": 0.86,
+    "note": "按用户要求补录的生活惯例流水，不是 demo 展示数据。"
+  }
+]

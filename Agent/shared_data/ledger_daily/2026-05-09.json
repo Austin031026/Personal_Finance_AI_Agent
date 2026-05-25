@@ -1,0 +1,13 @@
+[
+  {
+    "id": "seed-20260509-friends-meal",
+    "createdAt": "2026-05-09T19:40:00+08:00",
+    "source": "seeded_lifestyle",
+    "rawText": "和朋友吃饭",
+    "amount": 118.0,
+    "category": "餐饮",
+    "merchant": "校外餐厅",
+    "confidence": 0.86,
+    "note": "按用户要求补录的生活惯例流水，不是 demo 展示数据。"
+  }
+]

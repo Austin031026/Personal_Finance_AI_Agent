@@ -1,0 +1,13 @@
+[
+  {
+    "id": "seed-20260425-gift",
+    "createdAt": "2026-04-25T15:40:00+08:00",
+    "source": "seeded_lifestyle",
+    "rawText": "同学生日礼物",
+    "amount": 96.0,
+    "category": "社交礼物",
+    "merchant": "",
+    "confidence": 0.86,
+    "note": "按用户要求补录的生活惯例流水，不是 demo 展示数据。"
+  }
+]

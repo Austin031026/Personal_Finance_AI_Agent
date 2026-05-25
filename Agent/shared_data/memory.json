@@ -1,0 +1,60 @@
+{
+  "updatedAt": "2026-05-17T11:55:43.313208+08:00",
+  "monthlyBudget": 5000,
+  "topCategories": [
+    {
+      "category": "购物",
+      "count": 1,
+      "total": 4299.0,
+      "average": 4299.0
+    },
+    {
+      "category": "数码",
+      "count": 1,
+      "total": 1999.0,
+      "average": 1999.0
+    },
+    {
+      "category": "餐饮",
+      "count": 30,
+      "total": 915.23,
+      "average": 30.51
+    },
+    {
+      "category": "生活用品",
+      "count": 7,
+      "total": 401.0,
+      "average": 57.29
+    },
+    {
+      "category": "娱乐",
+      "count": 5,
+      "total": 194.0,
+      "average": 38.8
+    },
+    {
+      "category": "学习",
+      "count": 4,
+      "total": 150.0,
+      "average": 37.5
+    }
+  ],
+  "merchantHints": {
+    "食堂": 7,
+    "瑞幸": 3,
+    "打印店": 2,
+    "超市": 5,
+    "校园书店": 2,
+    "校外餐厅": 2,
+    "美团": 1,
+    "淘宝": 1,
+    "DeepSeek API": 1,
+    "Apple Store": 1,
+    "CATERERS": 1
+  },
+  "knowledgeTags": [],
+  "notes": [
+    "local memory 只保存在共享目录 shared_data/memory.json。",
+    "已根据历史流水更新偏好分类和商户线索。"
+  ]
+}

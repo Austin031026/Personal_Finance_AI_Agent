@@ -1,0 +1,19 @@
+[
+  {
+    "id": "20260517030433-3c71b0f6",
+    "createdAt": "2026-05-17T03:04:33+08:00",
+    "updatedAt": "2026-05-17T03:04:40+08:00",
+    "status": "active",
+    "source": "qq",
+    "userId": "19A458F49F5151DCD435470182616870",
+    "nickname": "Austin",
+    "item": "一个新的",
+    "targetAmount": 2200.0,
+    "currentSaved": 0.0,
+    "deadline": "2026-05-31",
+    "reason": "我的switch内存不够用了，想换一个新的，我看到现在的 switch有国补好划算，补贴下来2200，我好想下个月月初换，你制定一个计划。",
+    "notes": [],
+    "confirmedAt": "2026-05-17T03:04:40+08:00",
+    "confirmationText": "预算是2200，下个月月初买Switch"
+  }
+]

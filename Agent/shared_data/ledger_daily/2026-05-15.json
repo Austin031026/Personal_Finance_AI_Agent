@@ -1,0 +1,39 @@
+[
+  {
+    "id": "seed-20260515-movie",
+    "createdAt": "2026-05-15T21:10:00+08:00",
+    "source": "seeded_lifestyle",
+    "rawText": "和同学看电影",
+    "amount": 42.0,
+    "category": "娱乐",
+    "merchant": "",
+    "confidence": 0.86,
+    "note": "按用户要求补录的生活惯例流水，不是 demo 展示数据。"
+  },
+  {
+    "id": "20260515213311-e30cc042",
+    "createdAt": "2026-05-15T21:33:11.690355+08:00",
+    "source": "text",
+    "parser": "llm",
+    "rawText": "我吃了一碗面，是10+2",
+    "amount": 12,
+    "category": "餐饮",
+    "confidence": 0.9,
+    "advice": [
+      "餐饮支出合理，建议控制每日餐饮预算在60元以内。"
+    ]
+  },
+  {
+    "id": "20260515214022-0dd60893",
+    "createdAt": "2026-05-15T21:40:22.179541+08:00",
+    "source": "text",
+    "parser": "llm",
+    "rawText": "一个大饼花了四块三毛钱",
+    "amount": 4.3,
+    "category": "餐饮",
+    "confidence": 0.95,
+    "advice": [
+      "早餐花费合理，注意日常餐饮总预算。"
+    ]
+  }
+]

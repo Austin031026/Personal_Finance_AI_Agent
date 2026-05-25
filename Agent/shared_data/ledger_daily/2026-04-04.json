@@ -1,0 +1,13 @@
+[
+  {
+    "id": "seed-20260404-movie",
+    "createdAt": "2026-04-04T20:30:00+08:00",
+    "source": "seeded_lifestyle",
+    "rawText": "周末看电影",
+    "amount": 45.0,
+    "category": "娱乐",
+    "merchant": "",
+    "confidence": 0.86,
+    "note": "按用户要求补录的生活惯例流水，不是 demo 展示数据。"
+  }
+]

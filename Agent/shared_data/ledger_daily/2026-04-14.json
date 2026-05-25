@@ -1,0 +1,13 @@
+[
+  {
+    "id": "seed-20260414-takeout",
+    "createdAt": "2026-04-14T12:40:00+08:00",
+    "source": "seeded_lifestyle",
+    "rawText": "外卖午饭",
+    "amount": 26.0,
+    "category": "餐饮",
+    "merchant": "美团",
+    "confidence": 0.86,
+    "note": "按用户要求补录的生活惯例流水，不是 demo 展示数据。"
+  }
+]

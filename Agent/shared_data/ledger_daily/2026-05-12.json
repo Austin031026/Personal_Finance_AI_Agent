@@ -1,0 +1,24 @@
+[
+  {
+    "id": "seed-20260512-metro",
+    "createdAt": "2026-05-12T08:35:00+08:00",
+    "source": "seeded_lifestyle",
+    "rawText": "地铁去实习面试",
+    "amount": 7.0,
+    "category": "交通",
+    "merchant": "",
+    "confidence": 0.86,
+    "note": "按用户要求补录的生活惯例流水，不是 demo 展示数据。"
+  },
+  {
+    "id": "seed-20260512-coffee",
+    "createdAt": "2026-05-12T15:08:00+08:00",
+    "source": "seeded_lifestyle",
+    "rawText": "咖啡 提神",
+    "amount": 18.0,
+    "category": "餐饮",
+    "merchant": "瑞幸",
+    "confidence": 0.86,
+    "note": "按用户要求补录的生活惯例流水，不是 demo 展示数据。"
+  }
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "id": "seed-20260504-breakfast",
+    "createdAt": "2026-05-04T08:15:00+08:00",
+    "source": "seeded_lifestyle",
+    "rawText": "早餐 鸡蛋饼",
+    "amount": 8.5,
+    "category": "餐饮",
+    "merchant": "",
+    "confidence": 0.86,
+    "note": "按用户要求补录的生活惯例流水，不是 demo 展示数据。"
+  },
+  {
+    "id": "seed-20260504-bus",
+    "createdAt": "2026-05-04T09:10:00+08:00",
+    "source": "seeded_lifestyle",
+    "rawText": "公交去图书馆",
+    "amount": 4.0,
+    "category": "交通",
+    "merchant": "",
+    "confidence": 0.86,
+    "note": "按用户要求补录的生活惯例流水，不是 demo 展示数据。"
+  }
+]

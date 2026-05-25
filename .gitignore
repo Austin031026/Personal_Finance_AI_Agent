@@ -1,0 +1,15 @@
+.DS_Store
+
+# Go and network caches stay local.
+WeChat-Agent/cache/*
+!WeChat-Agent/cache/.gitkeep
+
+# Runtime locks and Python bytecode.
+shared_data/.finance.lock
+shared_data/.pycache/
+__pycache__/
+*.pyc
+
+# Keep legacy WeChat demo runtime data out of version control.
+WeChat-Agent/data/*
+!WeChat-Agent/data/.gitkeep

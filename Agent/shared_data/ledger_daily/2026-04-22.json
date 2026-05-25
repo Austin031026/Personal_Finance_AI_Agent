@@ -1,0 +1,13 @@
+[
+  {
+    "id": "seed-20260422-ai",
+    "createdAt": "2026-04-22T22:15:00+08:00",
+    "source": "seeded_lifestyle",
+    "rawText": "AI 工具订阅",
+    "amount": 18.0,
+    "category": "AI工具",
+    "merchant": "",
+    "confidence": 0.86,
+    "note": "按用户要求补录的生活惯例流水，不是 demo 展示数据。"
+  }
+]

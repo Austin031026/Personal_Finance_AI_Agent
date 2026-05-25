@@ -1,0 +1,16 @@
+{
+  "fundcode": "161725",
+  "name": "招商中证白酒指数(LOF)A",
+  "jzrq": "2026-05-15",
+  "dwjz": "0.5861",
+  "gsz": "",
+  "gszzl": "-2.25",
+  "gztime": "2026-05-15",
+  "quoteKind": "latest_net_value",
+  "source": "fund.eastmoney.com",
+  "estimatedGrowthValue": -2.25,
+  "direction": "下跌",
+  "riskLabel": "波动较高",
+  "ok": true,
+  "fetchedAt": "2026-05-17T03:06:54+08:00"
+}

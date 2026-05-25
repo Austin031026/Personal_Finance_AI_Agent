@@ -1,0 +1,13 @@
+[
+  {
+    "id": "seed-20260513-shirt",
+    "createdAt": "2026-05-13T20:12:00+08:00",
+    "source": "seeded_lifestyle",
+    "rawText": "买夏天短袖",
+    "amount": 89.0,
+    "category": "服饰",
+    "merchant": "淘宝",
+    "confidence": 0.86,
+    "note": "按用户要求补录的生活惯例流水，不是 demo 展示数据。"
+  }
+]

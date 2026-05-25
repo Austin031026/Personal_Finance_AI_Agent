@@ -1,0 +1,13 @@
+[
+  {
+    "id": "seed-20260424-noodles",
+    "createdAt": "2026-04-24T18:50:00+08:00",
+    "source": "seeded_lifestyle",
+    "rawText": "晚饭 面",
+    "amount": 13.0,
+    "category": "餐饮",
+    "merchant": "",
+    "confidence": 0.86,
+    "note": "按用户要求补录的生活惯例流水，不是 demo 展示数据。"
+  }
+]

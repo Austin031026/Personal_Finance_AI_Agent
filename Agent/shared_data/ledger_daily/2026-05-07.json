@@ -1,0 +1,13 @@
+[
+  {
+    "id": "seed-20260507-coffee",
+    "createdAt": "2026-05-07T15:40:00+08:00",
+    "source": "seeded_lifestyle",
+    "rawText": "咖啡",
+    "amount": 18.0,
+    "category": "餐饮",
+    "merchant": "瑞幸",
+    "confidence": 0.86,
+    "note": "按用户要求补录的生活惯例流水，不是 demo 展示数据。"
+  }
+]

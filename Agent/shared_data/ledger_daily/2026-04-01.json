@@ -1,0 +1,35 @@
+[
+  {
+    "id": "seed-20260401-breakfast",
+    "createdAt": "2026-04-01T08:10:00+08:00",
+    "source": "seeded_lifestyle",
+    "rawText": "早餐 豆浆和包子",
+    "amount": 8.5,
+    "category": "餐饮",
+    "merchant": "食堂",
+    "confidence": 0.86,
+    "note": "按用户要求补录的生活惯例流水，不是 demo 展示数据。"
+  },
+  {
+    "id": "seed-20260401-lunch",
+    "createdAt": "2026-04-01T12:25:00+08:00",
+    "source": "seeded_lifestyle",
+    "rawText": "午饭 盖浇饭",
+    "amount": 18.0,
+    "category": "餐饮",
+    "merchant": "食堂",
+    "confidence": 0.86,
+    "note": "按用户要求补录的生活惯例流水，不是 demo 展示数据。"
+  },
+  {
+    "id": "seed-20260401-metro",
+    "createdAt": "2026-04-01T18:40:00+08:00",
+    "source": "seeded_lifestyle",
+    "rawText": "地铁往返学校",
+    "amount": 6.0,
+    "category": "交通",
+    "merchant": "",
+    "confidence": 0.86,
+    "note": "按用户要求补录的生活惯例流水，不是 demo 展示数据。"
+  }
+]

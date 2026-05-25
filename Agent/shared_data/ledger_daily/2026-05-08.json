@@ -1,0 +1,24 @@
+[
+  {
+    "id": "seed-20260508-metro",
+    "createdAt": "2026-05-08T18:05:00+08:00",
+    "source": "seeded_lifestyle",
+    "rawText": "地铁",
+    "amount": 6.0,
+    "category": "交通",
+    "merchant": "",
+    "confidence": 0.86,
+    "note": "按用户要求补录的生活惯例流水，不是 demo 展示数据。"
+  },
+  {
+    "id": "seed-20260508-dinner",
+    "createdAt": "2026-05-08T19:10:00+08:00",
+    "source": "seeded_lifestyle",
+    "rawText": "晚饭 黄焖鸡",
+    "amount": 23.0,
+    "category": "餐饮",
+    "merchant": "",
+    "confidence": 0.86,
+    "note": "按用户要求补录的生活惯例流水，不是 demo 展示数据。"
+  }
+]

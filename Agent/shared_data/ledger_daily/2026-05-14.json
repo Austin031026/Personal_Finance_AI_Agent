@@ -1,0 +1,13 @@
+[
+  {
+    "id": "seed-20260514-api",
+    "createdAt": "2026-05-14T22:05:00+08:00",
+    "source": "seeded_lifestyle",
+    "rawText": "DeepSeek API 调试项目",
+    "amount": 6.8,
+    "category": "AI工具",
+    "merchant": "DeepSeek API",
+    "confidence": 0.86,
+    "note": "按用户要求补录的生活惯例流水，不是 demo 展示数据。"
+  }
+]
